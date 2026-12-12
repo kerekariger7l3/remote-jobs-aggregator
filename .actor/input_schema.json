@@ -70,16 +70,8 @@
         "arbeitnow",
         "weworkremotely"
       ],
-      "description": "Which boards to read. All sources are official public feeds published by the boards themselves; listings link back to the board as their terms require.",
-      "editor": "select",
-      "enum": [
-        "remoteok",
-        "remotive",
-        "himalayas",
-        "jobicy",
-        "arbeitnow",
-        "weworkremotely"
-      ],
+      "description": "Which boards to read. Valid values: remoteok, remotive, himalayas, jobicy, arbeitnow, weworkremotely. All sources are official public feeds published by the boards themselves; listings link back to the board as their terms require.",
+      "editor": "stringList",
       "items": {
         "type": "string"
       },
