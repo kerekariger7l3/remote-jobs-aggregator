@@ -1,6 +1,5 @@
 {
   "schemaVersion": 1,
-  "$id": "https://apify.com/templates/inputs/js-start.json",
   "properties": {
     "categories": {
       "description": "Only keep jobs whose category or tags contain one of these terms (case-insensitive). Leave empty to keep all categories.",
