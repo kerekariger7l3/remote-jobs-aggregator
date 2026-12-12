@@ -1,1 +1,30 @@
-{"actorSpecification":1,"buildTag":"latest","dataset":"./dataset_schema.json","description":"Pulls the latest remote jobs from six official public feeds (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, We Work Remotely) into one deduplicated dataset with normalized salary ranges, parsed applicant eligibility (worldwide / region-restricted), and an only-new monitor mode for scheduled alert runs.","input":"./input_schema.json","meta":{"templateId":"js-start"},"name":"remote-jobs-aggregator","pricingInfos":[{"pricingModel":"PAY_PER_EVENT","pricingPerEvent":{"actorChargeEvents":{"job":{"eventDescription":"Charged once per deduplicated job row written to the dataset. Filtering, deduplication, monitor-mode skips and failed boards are free.","eventPriceUsd":0.003,"eventTitle":"Job delivered"}}}}],"title":"Remote Jobs Aggregator — 6 Boards, Salaries & Eligibility","version":"1.0"}
+{
+  "actorSpecification": 1,
+  "buildTag": "latest",
+  "description": "Pulls the latest remote jobs from six official public feeds (RemoteOK, Remotive, Himalayas, Jobicy, Arbeitnow, We Work Remotely) into one deduplicated dataset with normalized salary ranges, parsed applicant eligibility (worldwide / region-restricted), and an only-new monitor mode for scheduled alert runs.",
+  "input": "./input_schema.json",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "name": "remote-jobs-aggregator",
+  "pricingInfos": [
+    {
+      "pricingModel": "PAY_PER_EVENT",
+      "pricingPerEvent": {
+        "actorChargeEvents": {
+          "job": {
+            "eventDescription": "Charged once per deduplicated job row written to the dataset. Filtering, deduplication, monitor-mode skips and failed boards are free.",
+            "eventPriceUsd": 0.003,
+            "eventTitle": "Job delivered"
+          }
+        }
+      }
+    }
+  ],
+  "title": "Remote Jobs Aggregator \u2014 6 Boards, Salaries & Eligibility",
+  "version": "1.0",
+  "outputSchema": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
