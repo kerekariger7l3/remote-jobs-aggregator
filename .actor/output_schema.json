@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of the Remote Jobs Aggregator",
+  "description": "Dataset of deduplicated remote jobs from six official public boards.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Jobs",
+      "description": "Dataset containing all deduplicated remote job rows",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
